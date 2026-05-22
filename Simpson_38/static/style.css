@@ -1,0 +1,153 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    color: #222;
+}
+
+/* Main container (FIXED WIDTH) */
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Main title */
+h1 {
+    text-align: center;
+    font-size: 34px;
+    color: #1e3a8a;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* Sections (cards) */
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.section:hover {
+    transform: translateY(-3px);
+}
+
+/* Section headings */
+h2 {
+    color: #b91c1c;
+    border-left: 6px solid #1e3a8a;
+    padding-left: 12px;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+/* Form styling (keeps calculator neat) */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* Inputs (slightly better sizing) */
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1e3a8a;
+    box-shadow: 0 0 8px rgba(30,58,138,0.3);
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    background: linear-gradient(90deg, #1e3a8a, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    background: linear-gradient(90deg, #1e40af, #1d4ed8);
+}
+
+/* Result box */
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #dcfce7;
+    border-left: 6px solid #16a34a;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Error box */
+.error {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fee2e2;
+    border-left: 6px solid #dc2626;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #1e3a8a;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
